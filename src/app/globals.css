@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #282c3f;
+  /* CHANGE THIS ONE LINE TO UPDATE THE ENTIRE PROJECT FONT */
+  --font-main: "Georgia", serif;
+}
+
+@theme {
+  --color-brand-orange: #fc8019;
+  --color-brand-red: #e23744;
+  --color-brand-green: #48c479;
+
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-premium: 0 15px 40px -10px rgba(0, 0, 0, 0.1);
+
+  --radius-4xl: 2rem;
+
+  --font-sans: var(--font-main);
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-main) !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer utilities {
+  .glass {
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(243, 244, 246, 1);
+  }
+
+  .card-shadow {
+    box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.08);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
